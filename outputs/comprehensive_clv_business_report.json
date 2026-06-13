@@ -1,0 +1,142 @@
+{
+  "analysis_date": "2026-06-11T13:23:27.191592",
+  "executive_summary": {
+    "total_customers": 5878,
+    "total_predicted_revenue": 2488189.5185798174,
+    "average_clv": 423.3054642020785,
+    "median_clv": 131.865,
+    "high_value_customer_percentage": 8.82953385505274,
+    "high_churn_risk_percentage": 40.83021435862538
+  },
+  "segmentation_analysis": {
+    "clv_segments": {
+      "Low Value": 4106,
+      "Medium Value": 1253,
+      "High Value": 519
+    },
+    "rfm_segments": {
+      "Lost": 1526,
+      "Champions": 1292,
+      "Loyal Customers": 1141,
+      "Potential Loyalists": 1124,
+      "New Customers": 441,
+      "At Risk": 354
+    },
+    "churn_risk": {
+      "Low": 2889,
+      "High": 2400,
+      "Medium": 589
+    }
+  },
+  "top_customers": [
+    {
+      "CustomerID": 12346,
+      "Advanced_CLV": 60097.35156983407,
+      "CLV_Segment": "High Value",
+      "RFM_Segment": "At Risk"
+    },
+    {
+      "CustomerID": 14063,
+      "Advanced_CLV": 49826.58626067855,
+      "CLV_Segment": "High Value",
+      "RFM_Segment": "At Risk"
+    },
+    {
+      "CustomerID": 15032,
+      "Advanced_CLV": 44130.60238171307,
+      "CLV_Segment": "High Value",
+      "RFM_Segment": "At Risk"
+    },
+    {
+      "CustomerID": 12835,
+      "Advanced_CLV": 41650.28973565537,
+      "CLV_Segment": "High Value",
+      "RFM_Segment": "At Risk"
+    },
+    {
+      "CustomerID": 15372,
+      "Advanced_CLV": 17486.98774766096,
+      "CLV_Segment": "High Value",
+      "RFM_Segment": "Loyal Customers"
+    },
+    {
+      "CustomerID": 14249,
+      "Advanced_CLV": 17315.063889547797,
+      "CLV_Segment": "High Value",
+      "RFM_Segment": "At Risk"
+    },
+    {
+      "CustomerID": 18194,
+      "Advanced_CLV": 14578.97902008582,
+      "CLV_Segment": "High Value",
+      "RFM_Segment": "Loyal Customers"
+    },
+    {
+      "CustomerID": 13902,
+      "Advanced_CLV": 13496.210862153455,
+      "CLV_Segment": "High Value",
+      "RFM_Segment": "At Risk"
+    },
+    {
+      "CustomerID": 12482,
+      "Advanced_CLV": 13452.725750291263,
+      "CLV_Segment": "High Value",
+      "RFM_Segment": "At Risk"
+    },
+    {
+      "CustomerID": 12916,
+      "Advanced_CLV": 13112.898471768347,
+      "CLV_Segment": "High Value",
+      "RFM_Segment": "Loyal Customers"
+    },
+    {
+      "CustomerID": 14105,
+      "Advanced_CLV": 12835.787197876494,
+      "CLV_Segment": "High Value",
+      "RFM_Segment": "At Risk"
+    },
+    {
+      "CustomerID": 14160,
+      "Advanced_CLV": 12715.620857424477,
+      "CLV_Segment": "High Value",
+      "RFM_Segment": "At Risk"
+    },
+    {
+      "CustomerID": 18251,
+      "Advanced_CLV": 12104.93575144808,
+      "CLV_Segment": "High Value",
+      "RFM_Segment": "Loyal Customers"
+    },
+    {
+      "CustomerID": 13687,
+      "Advanced_CLV": 11880.84,
+      "CLV_Segment": "High Value",
+      "RFM_Segment": "Lost"
+    },
+    {
+      "CustomerID": 12918,
+      "Advanced_CLV": 10953.5,
+      "CLV_Segment": "High Value",
+      "RFM_Segment": "Lost"
+    }
+  ],
+  "recommendations": [
+    {
+      "priority": 9,
+      "title": "Develop High-Value Customer Base",
+      "description": "Only 8.8% are high-value customers",
+      "roi": "300-500%"
+    },
+    {
+      "priority": 8,
+      "title": "Urgent Churn Prevention Campaign",
+      "description": "40.8% at high churn risk",
+      "roi": "250-400%"
+    }
+  ],
+  "model_performance": {
+    "customers_modeled": 4255,
+    "advanced_modeling": true,
+    "correlation_simple_advanced": 0.04322501723746561
+  }
+}
