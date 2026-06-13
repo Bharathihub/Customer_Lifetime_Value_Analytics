@@ -1,42 +1,42 @@
-# 🎯 Advanced Customer Lifetime Value Analytics System
+# Advanced Customer Lifetime Value Analytics System
 
 A comprehensive, production-ready CLV analytics platform that combines advanced statistical modeling with business intelligence to predict customer value, segment customers, and optimize marketing strategies.
 
-## 🚀 Key Features
+## Key Features
 
-### 📊 **Advanced Predictive Modeling**
+### Advanced Predictive Modeling
 - **BG/NBD Model**: Predicts customer purchase frequency using Beta-Geometric/Negative Binomial Distribution
 - **Gamma-Gamma Model**: Estimates monetary value per transaction
 - **Statistical Validation**: Comprehensive model validation with confidence intervals
 - **Performance Metrics**: MAE, RMSE, MAPE, and R² for model assessment
 
-### 🎯 **Multi-Dimensional Customer Segmentation**
+### Multi-Dimensional Customer Segmentation
 - **RFM Analysis**: Recency, Frequency, Monetary segmentation with scoring
 - **CLV-Based Segments**: High, Medium, Low value customer classification
 - **Behavioral Clustering**: K-means clustering for behavioral pattern identification
 - **Churn Risk Scoring**: Probability-based churn prediction with risk categorization
 
-### 📈 **Interactive Dashboards & Visualization**
+### Interactive Dashboards & Visualization
 - **Plotly Interactive Charts**: CLV distributions, segment analysis, correlation matrices
 - **Streamlit Web App**: Real-time dashboard with filtering and drill-down capabilities
 - **Business Intelligence Views**: ROI analysis, budget optimization, customer journey maps
 - **Executive Summary Reports**: Automated insights and recommendations
 
-### 💡 **Business Intelligence & Optimization**
+### Business Intelligence & Optimization
 - **ROI Calculator**: Marketing return on investment by customer segment
 - **Budget Optimizer**: Data-driven marketing budget allocation recommendations
 - **Recommendation Engine**: Automated business strategy suggestions with priority scoring
 - **Performance Tracking**: KPI monitoring and trend analysis
 
-### 🔧 **Production-Ready Architecture**
+### Production-Ready Architecture
 - **REST API Service**: Real-time CLV scoring and batch prediction endpoints
 - **Comprehensive Testing**: Unit tests, integration tests, and performance benchmarks
 - **Configuration Management**: Flexible parameter tuning and environment-specific settings
 - **Logging & Monitoring**: Structured logging with performance metrics
 
-## 🛠️ Technical Implementation
+## Technical Implementation
 
-### **Core Technologies**
+### Core Technologies
 ```python
 # Machine Learning & Statistics
 - lifetimes (BG/NBD, Gamma-Gamma models)
@@ -54,7 +54,7 @@ A comprehensive, production-ready CLV analytics platform that combines advanced 
 - logging (structured monitoring)
 ```
 
-### **Model Architecture**
+### Model Architecture
 ```
 Raw Transaction Data → Data Cleaning → RFM Feature Engineering
                                             ↓
@@ -65,15 +65,15 @@ Business Intelligence ← Customer Segmentation ← Churn Risk Assessment
     Reports & APIs ← Interactive Dashboard ← Recommendations Engine
 ```
 
-## 📋 Installation & Setup
+## Installation & Setup
 
-### **Prerequisites**
+### Prerequisites
 ```bash
 Python 3.8+
 pip or conda package manager
 ```
 
-### **Installation**
+### Installation
 ```bash
 # Clone repository
 git clone <repository-url>
@@ -86,7 +86,7 @@ pip install -r requirements.txt
 mkdir -p outputs logs
 ```
 
-### **Data Preparation**
+### Data Preparation
 Your data should include these columns:
 - `CustomerID`: Unique customer identifier
 - `TransactionDate`: Transaction timestamp
@@ -102,9 +102,9 @@ CustomerID,TransactionDate,Invoice,Quantity,Price
 12347,2023-01-10,INV003,3,12.50
 ```
 
-## 🎮 Usage Examples
+## Usage Examples
 
-### **1. Complete Analysis Pipeline**
+### 1. Complete Analysis Pipeline
 ```python
 from advanced_clv_system import AdvancedCLVSystem
 
@@ -122,7 +122,7 @@ print(f"Customers analyzed: {len(results['processed_data'])}")
 print(f"Average CLV: ${results['business_metrics']['customer_metrics']['avg_clv']:.2f}")
 ```
 
-### **2. Interactive Dashboard**
+### 2. Interactive Dashboard
 ```bash
 # Launch Streamlit dashboard
 streamlit run streamlit_dashboard.py
@@ -131,7 +131,7 @@ streamlit run streamlit_dashboard.py
 # Upload data and explore interactive visualizations
 ```
 
-### **3. REST API Service**
+### 3. REST API Service
 ```bash
 # Start API server
 python api_service.py
@@ -166,7 +166,7 @@ GET /health
 GET /model/info
 ```
 
-### **4. Custom Analysis**
+### 4. Custom Analysis
 ```python
 from clv_models import CLVPredictor, CustomerSegmenter
 from data_processor import DataProcessor
@@ -186,27 +186,27 @@ segmenter = CustomerSegmenter()
 segments = segmenter.rfm_segmentation(clv_predictions)
 ```
 
-## 📊 Key Outputs & Reports
+## Key Outputs & Reports
 
-### **1. Customer Analytics**
+### 1. Customer Analytics
 - **CLV Predictions**: Individual customer lifetime value with confidence intervals
 - **Segment Classifications**: RFM segments (Champions, Loyal, At-Risk, etc.)
 - **Churn Risk Scores**: Probability-based churn likelihood assessment
 - **Behavioral Clusters**: Data-driven customer groupings
 
-### **2. Business Intelligence**
+### 2. Business Intelligence
 - **Executive Summary**: KPI overview with key insights and recommendations
 - **ROI Analysis**: Marketing effectiveness by customer segment
 - **Budget Optimization**: Data-driven marketing spend allocation
 - **Performance Metrics**: Model accuracy and business impact measurements
 
-### **3. Interactive Visualizations**
+### 3. Interactive Visualizations
 - **CLV Distribution**: Histograms and box plots of customer value
 - **Segment Analysis**: Pie charts and bar plots of customer segments  
 - **Correlation Matrices**: Feature relationships and CLV drivers
 - **Churn Risk Dashboard**: At-risk customer identification and prioritization
 
-### **4. Automated Reports**
+### 4. Automated Reports
 ```
 outputs/
 ├── advanced_clv_complete_results.xlsx    # Complete customer data with predictions
@@ -217,9 +217,9 @@ outputs/
 └── business_impact.html                  # ROI and business intelligence
 ```
 
-## 🧪 Testing & Validation
+## Testing & Validation
 
-### **Run Test Suite**
+### Run Test Suite
 ```bash
 # Run all tests
 python test_suite.py
@@ -230,13 +230,13 @@ python -m pytest test_suite.py::TestCLVModels
 python -m pytest test_suite.py::TestBusinessIntelligence
 ```
 
-### **Performance Benchmarks**
+### Performance Benchmarks
 - **Data Processing**: 10,000+ transactions/second
 - **Model Training**: <2 minutes for 10,000 customers  
 - **Batch Predictions**: 1,000+ customers/second
 - **Memory Usage**: <100MB for 50,000 customer dataset
 
-### **Model Validation Metrics**
+### Model Validation Metrics
 ```python
 # Typical performance on retail datasets:
 {
@@ -247,29 +247,29 @@ python -m pytest test_suite.py::TestBusinessIntelligence
 }
 ```
 
-## 🎯 Business Applications
+## Business Applications
 
-### **Marketing Optimization**
+### Marketing Optimization
 - **Customer Acquisition**: Target high-CLV lookalike audiences
 - **Retention Campaigns**: Prioritize at-risk high-value customers
 - **Budget Allocation**: Optimize spend across customer segments
 - **Personalization**: Tailor offers based on CLV and behavior patterns
 
-### **Strategic Planning**
+### Strategic Planning
 - **Revenue Forecasting**: Predict future revenue from customer base
 - **Customer Development**: Identify opportunities to increase customer value  
 - **Churn Prevention**: Proactive intervention for at-risk customers
 - **Portfolio Analysis**: Understand customer base composition and trends
 
-### **Operational Efficiency**
+### Operational Efficiency
 - **Resource Allocation**: Focus support and sales efforts on highest-value customers
 - **Inventory Management**: Stock products preferred by high-CLV segments
 - **Customer Service**: Prioritize service levels based on customer value
 - **Product Development**: Design offerings for specific customer segments
 
-## 🔧 Configuration & Customization
+## Configuration & Customization
 
-### **Model Parameters**
+### Model Parameters
 ```python
 # config.py - Adjust model settings
 config.model.prediction_period_days = 30      # Prediction timeframe
@@ -278,7 +278,7 @@ config.model.discount_rate = 0.01             # Future value discount rate
 config.model.penalizer_coef = 0.001           # Model regularization
 ```
 
-### **Segmentation Thresholds**
+### Segmentation Thresholds
 ```python
 # Customize segment definitions
 config.segmentation.high_value_threshold = 1000    # High-value CLV threshold
@@ -287,7 +287,7 @@ config.segmentation.churn_threshold_days = 90      # Churn risk recency threshol
 config.segmentation.rfm_quantiles = 5              # RFM scoring quantiles
 ```
 
-### **Visualization Settings**
+### Visualization Settings
 ```python
 # Dashboard customization
 config.visualization.color_palette = ['#1f77b4', '#ff7f0e', '#2ca02c']
@@ -295,29 +295,29 @@ config.visualization.figure_size = (12, 8)
 config.visualization.dpi = 300
 ```
 
-## 📈 Model Performance & Accuracy
+## Model Performance & Accuracy
 
-### **Statistical Validation**
+### Statistical Validation
 - **Cross-Validation**: 80/20 train-test split with time-series awareness
 - **Confidence Intervals**: 95% confidence bounds for all CLV predictions
 - **Model Diagnostics**: Log-likelihood, AIC, and convergence metrics
 - **Comparative Analysis**: Simple CLV vs. advanced probabilistic models
 
-### **Business Validation**
+### Business Validation
 - **Segment Stability**: Customer segment consistency over time
 - **Prediction Accuracy**: CLV prediction vs. actual customer behavior
 - **ROI Validation**: Marketing campaign performance against predictions
 - **A/B Testing Framework**: Built-in experimental design capabilities
 
-## 🤝 Contributing & Extensions
+## Contributing & Extensions
 
-### **Extension Points**
+### Extension Points
 - **Custom Models**: Add new CLV prediction algorithms
 - **Data Sources**: Integrate additional customer touchpoints
 - **Visualization**: Create domain-specific dashboard views
 - **Business Rules**: Implement company-specific segmentation logic
 
-### **Development Setup**
+### Development Setup
 ```bash
 # Development installation
 pip install -e .
@@ -331,18 +331,10 @@ flake8 *.py
 mypy *.py
 ```
 
-## 📄 License & Citations
+## License & Citations
 
 This project implements research from:
 - Fader, P. S., & Hardie, B. G. (2005). "A Note on Deriving the Pareto/NBD Model and Related Expressions"
 - Fader, P. S., Hardie, B. G., & Lee, K. L. (2005). "Counting Your Customers the Easy Way"
 
-## 💼 CV-Ready Project Summary
-
-**Advanced Customer Lifetime Value Analytics System**: Developed a comprehensive CLV prediction platform combining statistical modeling (BG/NBD, Gamma-Gamma) with business intelligence. Implemented end-to-end data pipeline processing 10K+ transactions, built interactive Plotly/Streamlit dashboards, created REST API for real-time scoring, and achieved 78% R² model accuracy. Generated automated business recommendations and ROI optimization strategies, resulting in data-driven marketing budget allocation framework.
-
-**Technical Skills Demonstrated**: Python, pandas, scikit-learn, statistical modeling, API development (Flask), interactive visualization (Plotly/Streamlit), test-driven development, configuration management, business intelligence, customer analytics, predictive modeling, and production deployment architecture.
-
----
-
-*This system transforms raw transaction data into actionable customer insights, enabling data-driven decision making for customer acquisition, retention, and revenue optimization.*
+This system transforms raw transaction data into actionable customer insights, enabling data-driven decision making for customer acquisition, retention, and revenue optimization.
